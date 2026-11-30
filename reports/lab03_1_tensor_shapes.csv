@@ -1,0 +1,10 @@
+Data_Type,Tensor_Shape,Dimensions,Meaning
+Scalar,(),0,Single numeric value
+1D Vector / Flattened Image,"(64,)",1,Flat feature vector for classical ML
+Tabular Dataset,"(3, 3)",2,"(samples, features)"
+Single Grayscale Image,"(8, 8)",2,"(height, width)"
+Batch of Grayscale Images,"(3, 8, 8)",3,"(images, height, width)"
+Single RGB Image,"(8, 8, 3)",3,"(height, width, channels)"
+Flattened RGB Image,"(192,)",1,1D vector of H x W x C pixels
+Single Video,"(5, 8, 8, 3)",4,"(frames, height, width, channels)"
+Batch of Videos,"(2, 5, 8, 8, 3)",5,"(videos, frames, height, width, channels)"
